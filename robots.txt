@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coffeebloom.com/sitemap.xml
